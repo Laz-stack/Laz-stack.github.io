@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.lazstack.chatbox",
+    "sha256_cert_fingerprints": ["92:1B:C2:95:A8:B7:0E:4C:83:F3:E0:58:55:EA:8D:B9:E6:E4:B2:33:89:D2:1D:2A:6B:C2:F5:1C:A1:F5:08:2B"]
+  }
+}]
